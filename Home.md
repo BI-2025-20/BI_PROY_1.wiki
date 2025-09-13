@@ -42,3 +42,4 @@ Por ejemplo, palabras como “pobreza”, “salud”, “educación”, “acce
 ### Justificación:
 Esta información es útil porque permite a la organización entender no solo la clasificación, sino también el “porqué” detrás de cada asignación, facilitando la toma de decisiones basada en datos y el diseño de estrategias más efectivas.
 
+Video explicando proyecto y resultados.
