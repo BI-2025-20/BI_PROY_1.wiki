@@ -2,7 +2,7 @@
 
 ## Bienvenida
 
-Welcome to the **BI\_PROY\_1 wiki**.
+Welcome to the **Proyecto 1 Analitica de textos PARTE 1**.
 
 Este proyecto tuvo como objetivo desarrollar modelos supervisados para la **categorización de opiniones** en relación con los Objetivos de Desarrollo Sostenible (ODS).
 
