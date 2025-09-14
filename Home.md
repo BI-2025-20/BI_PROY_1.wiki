@@ -81,7 +81,8 @@ Se entrega un video de máximo cinco minutos que incluye:
 * Explicación del proyecto, metodología y resultados.
 * Justificación del modelo seleccionado.
 * Retos enfrentados y cómo fueron resueltos.
-* Uso que el grupo dio a ChatGPT como apoyo en el proceso.
+
+video : https://youtu.be/znQ0f6nn_as
 
 ---
 
