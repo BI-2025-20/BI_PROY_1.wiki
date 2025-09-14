@@ -1,4 +1,4 @@
-# Wiki del Proyecto – Proyecto 1 Analitica de textos PARTE 1
+# Proyecto 1 Analitica de textos PARTE 1
 
 ## Bienvenida
 
