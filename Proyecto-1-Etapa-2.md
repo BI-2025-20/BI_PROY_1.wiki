@@ -173,3 +173,5 @@ La distribución es equitativa, reflejando el compromiso y la calidad de la cont
 - Optimizar el proceso de generación de ejemplos para clases minoritarias.
 
 ---
+
+video : https://youtu.be/3PBySW8Uf-c
